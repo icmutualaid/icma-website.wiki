@@ -1,34 +1,68 @@
-TODO
+**If you just want to develop and test the app, you only need to complete the first few parts of "[Blog setup](https://github.com/icmutualaid/icma-website/wiki/Installation/_edit#blog-setup)" (stop before "Set up gunicorn").**
 
-Old instructions from README
-
-1. download the project: `git clone https://github.com/icmutualaid/icma-website.git`
-2. create a python venv (in vscode, `Python > Create Environment…`) and install dependencies (vscode will do this automatically; otherwise, `pip install -e .`)
-3. initialize the db: `flask --app blog init-db`
-4. add an admin user: `flask --app blog create-user myusername mypassword`
-5. start the webserver in debug mode: `flask --app blog run --debug`
+# System assumptions
 
 # Initial system setup
 
-## System assumptions
+You will need superuser privileges for this stuff.
 
 ## Set up the nginx user
 
+```
+adduser nginx
+usermod -aG www-data nginx
+```
+
 ## Install packages
 
-# Flask app setup
+```
+apt install python3 gunicorn nginx
+```
+
+# Blog setup
 
 ## Clone the repository
 
+Download the blog app (this project).
+
+This will create a directory `./icma-website/` in your current working directory, but you can name it whatever you like.
+
+```
+git clone https://github.com/icmutualaid/icma-website.git
+```
+
 ## Set up a virtual environment
 
-### Install dependencies
+Set up venv and install dependencies:
+
+```
+python3 -m venv .venv
+pip3 install -e .
+```
 
 ## Set up the database
 
+```
+flask --app blog init-db
+```
+
 ### Create a blog admin user
 
-# Gunicorn setup
+No, this isn't the best way to do authentication, but it is one of the easiest ways.
+
+```
+flask --app blog create-user [username] [password]
+```
+
+### Test that the app runs
+
+```
+flask --app blog run --debug
+```
+
+**If you just want to test the blog app, you can stop here.**
+
+## Set up gunicorn
 
 # MediaWiki setup
 
