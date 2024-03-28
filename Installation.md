@@ -40,13 +40,13 @@ python3 -m venv .venv
 pip3 install -e .
 ```
 
-## Set up the database
+## Create the database
 
 ```
 flask --app blog init-db
 ```
 
-### Create a blog admin user
+## Create a blog admin user
 
 No, this isn't the best way to do authentication, but it is one of the easiest ways.
 
@@ -54,13 +54,13 @@ No, this isn't the best way to do authentication, but it is one of the easiest w
 flask --app blog create-user [username] [password]
 ```
 
-### Test that the app runs
+## Test that the app runs
 
 ```
 flask --app blog run --debug
 ```
 
-**If you just want to test the blog app, you can stop here.**
+**If you just want to develop and test the blog app, you can stop here.**
 
 ## Set up gunicorn
 
