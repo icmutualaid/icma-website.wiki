@@ -1,4 +1,4 @@
-**If you just want to develop and test the app, you only need to complete the first few parts of "[Blog setup](https://github.com/icmutualaid/icma-website/wiki/Installation/_edit#blog-setup)" (stop before "Set up gunicorn").**
+**If you just want to develop and test the app, you only need to complete the first few parts of "[Blog setup](https://github.com/icmutualaid/icma-website/wiki/Installation/#blog-setup)" (stop before "Set up gunicorn").**
 
 # System assumptions
 
