@@ -2,6 +2,10 @@
 
 # System assumptions
 
+I'm running it on Debian but you should be able to get it to work on other distros without too much trouble. If you have something weirder installed, then you probably know what you're doing anyway.
+
+If you want to run it on Windows good luck.
+
 # Initial system setup
 
 You will need superuser privileges for this stuff.
