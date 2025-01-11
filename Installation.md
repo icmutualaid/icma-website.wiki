@@ -31,6 +31,13 @@ Download the blog app (this project).
 
 This will create a directory `./icma-website/` in your current working directory, but you can name it whatever you like.
 
+Put this somewhere normal, and give it to the `nginx` user, like this:
+
+```
+sudo apt install git
+cd /usr/lib/
+sudo git clone https://github.com/icmutualaid/icma-website/
+chown nginx:www-data -R icma-website/
 ```
 git clone https://github.com/icmutualaid/icma-website.git
 ```
@@ -41,7 +48,9 @@ Set up venv and install dependencies:
 
 ```
 python3 -m venv .venv
-pip3 install -e .
+source .venv/bin/activate
+python3 -m pip install --upgrade pip
+python3 -m pip install -e .
 ```
 
 ## Create the database
