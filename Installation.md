@@ -39,8 +39,6 @@ cd /usr/lib/
 sudo git clone https://github.com/icmutualaid/icma-website/
 chown nginx:www-data -R icma-website/
 ```
-git clone https://github.com/icmutualaid/icma-website.git
-```
 
 ## Set up a virtual environment
 
