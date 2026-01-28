@@ -4,20 +4,6 @@
 
 ### Command-line interface (CLI)
 
-#### `init-db`: creates (or destroys and recreates) the blog database
-
-Usage: `init-db`
-
-Run once during installation to set up the `blog.sqlite` database. Run again to fuck up your whole day. Hope you took a backup!
-
-**This will destroy all blog posts and blog admins!**
-
-> ##### Technical
-> 
-> Implemented in `blog/db.py`, covered in `tests/test_db.py`
-
-***
-
 #### `create-user`: creates a blog admin user
 
 Usage: `create-user [username] [password]`
