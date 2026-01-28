@@ -96,4 +96,4 @@ In the project directory, run `flask create-user username password`
 
 In the project directory, run `flask --app blog run --debug`
 
-The VSCode terminal will link you to the IP your webserver is listening on, probably https://127.0.0.1:5000. Open it in your browser. If you see the website, you win!
+The VSCode terminal will link you to the IP your webserver is listening on, probably http://127.0.0.1:5000. Open it in your browser. If you see the website, you win!
